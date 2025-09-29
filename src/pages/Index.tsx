@@ -52,6 +52,9 @@ const Index = () => {
     } else if (user.role === "farmer") {
       navigate("/farmer-dashboard");
     }
+    else if (user.role === "lab") {
+      navigate("/lab-testing");
+    }
   };
 
   const renderContent = () => {
